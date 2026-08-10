@@ -116,6 +116,7 @@ class GatewayResponse extends GatewayParameterList
 //
 //////////////////////////////////////////////////////////////////////
 //
+    /* --- start response constants --- */
     static function _3DSECURE_DEVICE_COLLECTION_JWT()
     {
         return "_3DSECURE_DEVICE_COLLECTION_JWT";
@@ -576,5 +577,5 @@ class GatewayResponse extends GatewayParameterList
     static function APPLE_PAY_MERCHANT_TOKEN_ID() {
         return "applePayMerchantTokenId";
     }
-
+    /* --- end response constants --- */
 }
