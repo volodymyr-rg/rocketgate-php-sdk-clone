@@ -109,6 +109,7 @@ class GatewayRequest extends GatewayParameterList
 //
 //////////////////////////////////////////////////////////////////////
 //
+    /* --- start request constants --- */
     static function _3DSECURE_DF_REFERENCE_ID()
     {
         return "_3DSECURE_DF_REFERENCE_ID";
@@ -865,5 +866,5 @@ class GatewayRequest extends GatewayParameterList
     {
         return "NETWORKTOKENIZATIONDISABLED";
     }
-
+    /* --- end request constants --- */
 }
